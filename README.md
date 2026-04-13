@@ -37,8 +37,6 @@ notebooks/		#jupyter notebooks (one for each "process")
 src/			#reusable python functions (xV calculation, Sim score assignment, VSI calculation)
 outputs/charts/		#similarity pie charts comparing two players
 
----
-
 ## Limitations & Future Work
 This is effective for urgent signings rather than long term as it doesn't take into account progression over time, and the metrics (xV and score) are based on current performance.
 
